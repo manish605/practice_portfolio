@@ -1,0 +1,24 @@
+h1 {
+  text-align: center;
+  color: rgb(21, 25, 240);
+  font-size: 40px;
+  border-bottom: 2px solid rgb(11, 11, 11);
+}
+h2 {
+  color: rgb(216, 109, 129);
+  font-size: 30px;
+  border-bottom: 2px solid rgb(11, 11, 11);
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+}
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.profile img {
+  height: 200px;
+  width: 150px;
+  border: 2px solid rgb(51, 26, 26);
+}
